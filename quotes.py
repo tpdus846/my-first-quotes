@@ -1,0 +1,1 @@
+print("Happiness can be found, even in the darkest time, if only one remembers to turn on the light")
