@@ -1,0 +1,1 @@
+print("It is our choices, that show us what we truly are, far more than our abilities.")
